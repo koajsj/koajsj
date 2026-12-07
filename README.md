@@ -1,19 +1,15 @@
 # Hi, I'm koajsj 👋
 
-### From SwiftUI apps to secure systems, I build software that solves practical problems. ⚡
+### I turn everyday friction into software that feels effortless. ✨
 
-I work across the stack, creating native Apple apps, privacy-focused products, and tools for AI-assisted development. I care about clear interfaces, secure defaults, and the details that make software reliable in everyday use. 🛠️🔐
+I build native Apple apps, privacy-minded systems, and tools for developers. I enjoy taking a problem from first idea to finished product, shaping clear user experiences, and making reliability part of the design from day one. 🛠️🔐
 
-### 🚀 Selected projects
+### 🚀 Things I've built
 
-- **[Luma](https://github.com/koajsj/luma)** — Privacy-focused messaging.
-- **[CourseSchedule iOS](https://github.com/koajsj/course-schedule-ios)** — A native app for organizing classes and schedules.
-- **[CodexUsager](https://github.com/koajsj/codexusager)** — A macOS dashboard for AI coding usage.
+- **[Luma](https://github.com/koajsj/luma)** — Private messaging, designed with care.
+- **[CourseSchedule iOS](https://github.com/koajsj/course-schedule-ios)** — A simpler way to keep class schedules in order.
+- **[CodexUsager](https://github.com/koajsj/codexusager)** — AI coding usage, made easier to understand.
 
-### 🧭 What I value
-
-Useful products · privacy by design · reliable engineering · thoughtful UX
-
-### 🛠️ Tools
+### 🧰 My toolkit
 
 Swift · SwiftUI · TypeScript · React · Vue · Go · Rust
